@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- venom implants -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="VenomSynthesis"]</xpath>
     <match Class="PatchOperationSequence">
@@ -15,7 +14,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- basic implants -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="I_BasicImplants"]</xpath>
     <match Class="PatchOperationSequence">
@@ -45,7 +43,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- advanced dead man's switches -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="FurtherDeadManSwitch"]</xpath>
     <match Class="PatchOperationSequence">
@@ -65,7 +62,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- advanced specialized limbs -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="EPOE_AdvancedSpecializedLimbs"]</xpath>
     <match Class="PatchOperationSequence">
@@ -84,7 +80,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- bionic compact weapons -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="EPOE_AdvancedCompactWeaponry"]</xpath>
     <match Class="PatchOperationSequence">
@@ -103,7 +98,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- bionic tails -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="I_BionicTails"]</xpath>
     <match Class="PatchOperationSequence">
@@ -122,7 +116,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- biomimicry -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="I_Biomimicry"]</xpath>
     <match Class="PatchOperationSequence">
@@ -141,7 +134,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- eltex augmentation -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="I_EltexAugmentation"]</xpath>
     <match Class="PatchOperationSequence">
@@ -160,7 +152,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- emergency implants -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="LTS_EmergencyImplants"]</xpath>
     <match Class="PatchOperationSequence">
@@ -179,7 +170,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- field manipulation implants -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="LTS_FieldManipulationImplants"]</xpath>
     <match Class="PatchOperationSequence">
@@ -198,7 +188,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- subdermal armor -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="I_SubdermalArmour"]</xpath>
     <match Class="PatchOperationSequence">
@@ -217,7 +206,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- synthetic repair -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="EPOE_SyntheticRepair"]</xpath>
     <match Class="PatchOperationSequence">
@@ -236,7 +224,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- optimizing nanobots -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="EPOE_OrganicOptimizer"]</xpath>
     <match Class="PatchOperationSequence">
@@ -255,7 +242,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- synthetic organ integration -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="EPOE_SyntheticOrgansIntegration"]</xpath>
     <match Class="PatchOperationSequence">
@@ -274,7 +260,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- toxin filtration -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="ToxFiltration"]</xpath>
     <match Class="PatchOperationSequence">
@@ -293,7 +278,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- hygiene bionics -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="HygieneBionics"]</xpath>
     <match Class="PatchOperationSequence">
@@ -310,7 +294,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- mechanite modules -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="BM_MechaniteModules"]</xpath>
     <match Class="PatchOperationSequence">
@@ -329,7 +312,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- ultratech arm modules -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="LTS_ModularBionicWeaponryUltra"]</xpath>
     <match Class="PatchOperationSequence">
@@ -348,7 +330,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- psychic implants -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="PsychicSustainer"]</xpath>
     <match Class="PatchOperationSequence">
@@ -364,7 +345,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- teeth replacement -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="USH_TeethRes"]</xpath>
     <match Class="PatchOperationSequence">
@@ -385,7 +365,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- skin replacement -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="USH_SkinRes"]</xpath>
     <match Class="PatchOperationSequence">
@@ -406,7 +385,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- revenant invisibility -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="RevenantInvisibility"]</xpath>
     <match Class="PatchOperationSequence">
@@ -416,7 +394,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- neural casting -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="AC_NeuralCasting"]</xpath>
     <match Class="PatchOperationSequence">
@@ -429,7 +406,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- deep mind scanning -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="USH_DeepMindScanningRes"]</xpath>
     <match Class="PatchOperationSequence">
@@ -444,7 +420,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- advanced cybertech -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="USH_AdvancedCybertech"]</xpath>
     <match Class="PatchOperationSequence">
@@ -455,7 +430,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- questionable food production -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="WCE2_QuestionableFoodProduction"]</xpath>
     <match Class="PatchOperationSequence">
@@ -464,7 +438,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- neutroamine incubation -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="WCE2_NeutroamineIncubation"]</xpath>
     <match Class="PatchOperationSequence">
@@ -473,7 +446,6 @@
       </operations>
     </match>
   </Operation>
-  <!-- organ destabilization -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="WCE2_OrganDestabilization"]</xpath>
     <match Class="PatchOperationSequence">

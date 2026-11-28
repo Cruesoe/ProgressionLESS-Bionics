@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-Offline checks for the merged research. Run by Deploy-Mod.ps1; exits non-zero on failure.
+Offline checks for the merged research; exits non-zero on failure.
 
 .DESCRIPTION
 - every XML file under Common parses and holds something;
