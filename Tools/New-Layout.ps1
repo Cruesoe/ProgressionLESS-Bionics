@@ -7,9 +7,9 @@ Places every Ferny_ project that would otherwise sit on the Main tab, wherever i
 patch that creates it). Columns go in era order (never left of a prerequisite's era), each project sits right of its
 prerequisites on the tab, and each column holds at most -Rows projects -RowStep apart from Y 0: rows up to Y 8.2 show
 complete cards at the measured 2560 x 1600, UI scale 1.5 profile. Projects on the Anomaly tab take -Anomaly positions.
-Run after Merge-GeneratedResearch.ps1; rerunning replaces the positions.
+Rerunning replaces the positions.
 #>
-# Anomaly tab: vanilla's projects end at X 6.5 (Get-TabSpace.ps1 -Tab Anomaly, 261015)
+# Anomaly tab: vanilla's projects end at X 6.5
 param([int]$Rows = 12, [double]$RowStep = 0.7, [hashtable]$Anomaly = @{
     'Ferny_Bionics_GhoulEnhancements' = '7.5,2.8'; 'Ferny_Bionics_AdvancedGhoulEnhancements' = '8.5,2.8'; 'Ferny_Bionics_AnomalyModules' = '7.5,4.5'
     'Ferny_Bionics_AnimalMutationImplants' = '7.5,5.3'; 'Ferny_Bionics_LTS_ModuleArm_Incinerator' = '7.5,6.1' })

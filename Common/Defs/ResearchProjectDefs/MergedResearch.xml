@@ -508,7 +508,7 @@
     <label>basic mechanitor implants</label>
     <description>Install the first implants that extend a mechanitor's control. Covers, depending on your mods: control sublink (standard), mech gestation processor and control sublink (high).</description>
     <baseCost>1200</baseCost>
-    <techLevel>Archotech</techLevel>
+    <techLevel>Spacer</techLevel>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
     <tab>Ferny_Bionics</tab>
     <researchViewX>10.00</researchViewX>
@@ -519,7 +519,7 @@
     <label>high mechanitor implants</label>
     <description>Install implants that let a mechanitor repair and shield mechanoids remotely. Covers, depending on your mods: remote repairer, remote shielder and system interlink.</description>
     <baseCost>1200</baseCost>
-    <techLevel>Archotech</techLevel>
+    <techLevel>Spacer</techLevel>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
     <prerequisites>
       <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
