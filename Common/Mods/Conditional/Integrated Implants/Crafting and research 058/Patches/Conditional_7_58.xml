@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="SkeletalBracing"]</xpath>
@@ -238,23 +238,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="SkeletalBracing"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="SkeletalBracing"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -263,31 +258,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="SkeletalBracing"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="SkeletalBracing"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="SkeletalBracing"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -296,23 +284,18 @@
     <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -320,23 +303,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -346,23 +325,18 @@
     <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -370,23 +344,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -396,23 +366,18 @@
     <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -420,23 +385,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -446,23 +407,18 @@
     <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -470,62 +426,50 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="SkeletalBracing"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">I_BasicImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_SkeletalBracing"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
 </Patch>

@@ -8,23 +8,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="DeathrestApparatus"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="DeathrestApparatus"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -33,31 +28,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="DeathrestApparatus"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="DeathrestApparatus"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="DeathrestApparatus"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -66,23 +54,18 @@
     <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -90,23 +73,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -116,23 +95,18 @@
     <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -140,23 +114,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -166,23 +136,18 @@
     <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -190,23 +155,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -216,23 +177,18 @@
     <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -240,63 +196,51 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestApparatus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Deathrest</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestApparatus"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]</xpath>
@@ -306,23 +250,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -331,31 +270,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -364,23 +296,18 @@
     <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -388,23 +315,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -414,23 +337,18 @@
     <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -438,23 +356,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -464,23 +378,22 @@
     <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Deathrest</li>
+            </researchPrerequisites>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Deathrest</li>
+            </researchPrerequisites>
+          </value>
         </li>
       </operations>
     </match>
@@ -488,23 +401,23 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Deathrest</li>
+              </researchPrerequisites>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Deathrest</li>
+              </researchPrerequisites>
+            </value>
           </li>
         </operations>
       </match>
@@ -514,23 +427,22 @@
     <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Deathrest</li>
+            </researchPrerequisites>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Deathrest</li>
+            </researchPrerequisites>
+          </value>
         </li>
       </operations>
     </match>
@@ -538,62 +450,58 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Deathrest</li>
+              </researchPrerequisites>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="DeathrestCapacitor"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Deathrest</li>
+              </researchPrerequisites>
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_SanguophageImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Deathrest</li>
+      </researchPrerequisites>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_DeathrestCapacitor"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False"><li>Deathrest</li></researchPrerequisites>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Deathrest</li>
+      </researchPrerequisites>
+    </value>
   </Operation>
 </Patch>

@@ -240,23 +240,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -265,31 +260,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -298,23 +286,18 @@
     <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -322,23 +305,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -348,23 +327,18 @@
     <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -372,23 +346,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -398,23 +368,18 @@
     <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -422,23 +387,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -448,23 +409,18 @@
     <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -472,63 +428,51 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FaceplateArachnid"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">LTS_BionicFaceplates</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FaceplateArachnid"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]</xpath>
@@ -538,23 +482,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -563,31 +502,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -596,23 +528,18 @@
     <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -620,23 +547,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -646,23 +569,18 @@
     <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -670,23 +588,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -696,23 +610,22 @@
     <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Firefoam</li>
+            </researchPrerequisites>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Firefoam</li>
+            </researchPrerequisites>
+          </value>
         </li>
       </operations>
     </match>
@@ -720,23 +633,23 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Firefoam</li>
+              </researchPrerequisites>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Firefoam</li>
+              </researchPrerequisites>
+            </value>
           </li>
         </operations>
       </match>
@@ -746,23 +659,22 @@
     <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Firefoam</li>
+            </researchPrerequisites>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Firefoam</li>
+            </researchPrerequisites>
+          </value>
         </li>
       </operations>
     </match>
@@ -770,63 +682,59 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Firefoam</li>
+              </researchPrerequisites>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_FireSupressionSystem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Firefoam</li>
+              </researchPrerequisites>
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">LTS_EmergencyImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Firefoam</li>
+      </researchPrerequisites>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_FireSupressionSystem"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False"><li>Firefoam</li></researchPrerequisites>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Firefoam</li>
+      </researchPrerequisites>
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
@@ -836,23 +744,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -861,31 +764,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -894,23 +790,18 @@
     <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -918,23 +809,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -944,23 +831,18 @@
     <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -968,23 +850,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -994,23 +872,18 @@
     <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1018,23 +891,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -1044,23 +913,18 @@
     <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1068,62 +932,50 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_GourmandTongue"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_MolecularImplants</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_LTS_GourmandTongue"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
 </Patch>

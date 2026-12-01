@@ -266,23 +266,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -291,31 +286,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -324,23 +312,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -348,23 +331,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -374,23 +353,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -398,23 +372,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -424,23 +394,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -448,23 +413,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -474,23 +435,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -498,63 +454,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_CryogenicNexus"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_USH_CryogenicNexus</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_CryogenicNexus"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_Glitterlink"]</xpath>
@@ -564,23 +508,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_Glitterlink"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_Glitterlink"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -589,31 +528,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_Glitterlink"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_Glitterlink"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_Glitterlink"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -622,23 +554,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -646,23 +573,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -672,23 +595,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -696,23 +614,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -722,23 +636,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -746,23 +655,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -772,23 +677,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -796,63 +696,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_Glitterlink"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_Glitterlink"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]</xpath>
@@ -862,23 +750,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -887,31 +770,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -920,23 +796,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -944,23 +815,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -970,23 +837,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -994,23 +856,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -1020,23 +878,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1044,23 +897,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -1070,23 +919,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1094,63 +938,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenSkinReplacement"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]</xpath>
@@ -1160,23 +992,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -1185,31 +1012,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -1218,23 +1038,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -1242,23 +1057,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -1268,23 +1079,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -1292,23 +1098,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -1318,23 +1120,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1342,23 +1139,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -1368,23 +1161,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1392,63 +1180,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_GoldenTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_GoldenTeethReplacement"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]</xpath>
@@ -1458,23 +1234,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -1483,31 +1254,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -1516,23 +1280,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -1540,23 +1299,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -1566,23 +1321,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -1590,23 +1340,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -1616,23 +1362,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1640,23 +1381,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -1666,23 +1403,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -1690,63 +1422,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_MemoryProjector"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_DeepMindScanningRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_MemoryProjector"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]</xpath>
@@ -1994,23 +1714,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -2019,31 +1734,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -2052,23 +1760,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -2076,23 +1779,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -2102,23 +1801,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -2126,23 +1820,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -2152,23 +1842,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -2176,23 +1861,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -2202,23 +1883,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -2226,63 +1902,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelSkinReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_SkinRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelSkinReplacement"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]</xpath>
@@ -2530,23 +2194,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -2555,31 +2214,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -2588,23 +2240,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -2612,23 +2259,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -2638,23 +2281,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -2662,23 +2300,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -2688,23 +2322,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -2712,23 +2341,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -2738,23 +2363,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -2762,63 +2382,51 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_PlasteelTeethReplacement"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_TeethRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_PlasteelTeethReplacement"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]</xpath>
@@ -3060,23 +2668,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -3085,31 +2688,24 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -3118,23 +2714,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -3142,23 +2733,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -3168,23 +2755,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -3192,23 +2774,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -3218,23 +2796,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -3242,23 +2815,19 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
@@ -3268,23 +2837,18 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
     <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False" />
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False" />
+          </value>
         </li>
       </operations>
     </match>
@@ -3292,62 +2856,50 @@ While it can save lives during short-term fire exposure, it becomes highly unsta
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="USH_TelepadIntegrator"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False" />
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False" />
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">USH_TelepadRes</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_USH_TelepadIntegrator"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False" />
+    </value>
   </Operation>
 </Patch>
