@@ -8,23 +8,18 @@
         <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker</xpath>
         <nomatch Class="PatchOperationSequence">
           <operations>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
-            <li Class="PatchOperationConditional">
+            <li Class="PatchOperationAdd">
               <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-              <match Class="PatchOperationAdd">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-                <value>
-                  <recipeMaker />
-                </value>
-              </match>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
             </li>
           </operations>
         </nomatch>
@@ -33,31 +28,24 @@
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
       <match Class="PatchOperationConditional">
-        <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker</xpath>
-        <nomatch Class="PatchOperationConditional">
-          <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker</xpath>
-          <nomatch Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
-                  <value>
-                    <recipeMaker />
-                  </value>
-                </match>
-              </li>
-            </operations>
-          </nomatch>
+        <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker</xpath>
+        <nomatch Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]</xpath>
+              <success>Always</success>
+              <value>
+                <recipeMaker />
+              </value>
+            </li>
+          </operations>
         </nomatch>
       </match>
     </nomatch>
@@ -66,23 +54,18 @@
     <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -90,23 +73,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisite</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -116,23 +95,18 @@
     <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+          </value>
         </li>
       </operations>
     </match>
@@ -140,23 +114,19 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisite)]</xpath>
-              <value>
-                <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+            </value>
           </li>
         </operations>
       </match>
@@ -166,23 +136,24 @@
     <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+              <li>PyrinthBionics_Research</li>
+            </researchPrerequisites>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+              <li>PyrinthBionics_Research</li>
+            </researchPrerequisites>
+          </value>
         </li>
       </operations>
     </match>
@@ -190,23 +161,25 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+                <li>PyrinthBionics_Research</li>
+              </researchPrerequisites>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker/researchPrerequisites</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+                <li>PyrinthBionics_Research</li>
+              </researchPrerequisites>
+            </value>
           </li>
         </operations>
       </match>
@@ -216,23 +189,24 @@
     <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-            </value>
-          </match>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+              <li>PyrinthBionics_Research</li>
+            </researchPrerequisites>
+          </value>
         </li>
-        <li Class="PatchOperationConditional">
+        <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-          <match Class="PatchOperationAdd">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-            </value>
-          </match>
+          <success>Always</success>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+              <li>PyrinthBionics_Research</li>
+            </researchPrerequisites>
+          </value>
         </li>
       </operations>
     </match>
@@ -240,62 +214,62 @@
       <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
       <match Class="PatchOperationSequence">
         <operations>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/ThingDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+                <li>PyrinthBionics_Research</li>
+              </researchPrerequisites>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-            <match Class="PatchOperationAdd">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="PyrinthBionics_PyrinthStomachItem"]/recipeMaker[not(researchPrerequisites)]</xpath>
-              <value>
-                <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+                <li>PyrinthBionics_Research</li>
+              </researchPrerequisites>
+            </value>
           </li>
         </operations>
       </match>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"][not(researchPrerequisite)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"][not(researchPrerequisite)]</xpath>
-      <value>
-        <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisite Inherit="False">Ferny_Bionics_BionicOrgans</researchPrerequisite>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+        <li>PyrinthBionics_Research</li>
+      </researchPrerequisites>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"][not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="Make_PyrinthBionics_PyrinthStomachItem"][not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False"><li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li><li>PyrinthBionics_Research</li></researchPrerequisites>
-      </value>
-    </match>
+    <success>Always</success>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li MayRequire="ludeon.rimworld.royalty">ArtificialMetabolism</li>
+        <li>PyrinthBionics_Research</li>
+      </researchPrerequisites>
+    </value>
   </Operation>
 </Patch>

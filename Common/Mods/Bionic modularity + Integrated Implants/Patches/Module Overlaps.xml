@@ -35,11 +35,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleSpine_RevenantVertebrae"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleSpine_RevenantVertebrae"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerRevenantVertebraeAbilityModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -76,32 +74,26 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleSpine_RevenantVertebrae"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleSpine_RevenantVertebrae"]</xpath>
-              <value>
-                <li>Ferny_Bionics_AnomalyModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_AnomalyModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleSpine_RevenantVertebrae"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleSpine_RevenantVertebrae"]</xpath>
-              <value>
-                <li>Ferny_Bionics_AnomalyModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_AnomalyModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleSpine_RevenantVertebrae"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleSpine_RevenantVertebrae"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerRevenantVertebraeAbilityModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerRevenantVertebraeAbilityModule</spawnThingOnRemoved>
+            </value>
           </li>
         </operations>
       </match>
@@ -142,11 +134,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleJaw_VenomFangs"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleJaw_VenomFangs"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerVenomFangsCombatModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -184,32 +174,26 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleJaw_VenomFangs"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleJaw_VenomFangs"]</xpath>
-              <value>
-                <li>Ferny_Bionics_MeleeModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_MeleeModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleJaw_VenomFangs"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleJaw_VenomFangs"]</xpath>
-              <value>
-                <li>Ferny_Bionics_MeleeModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_MeleeModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleJaw_VenomFangs"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleJaw_VenomFangs"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerVenomFangsCombatModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerVenomFangsCombatModule</spawnThingOnRemoved>
+            </value>
           </li>
         </operations>
       </match>
@@ -250,11 +234,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleKidney_DetoxifierKidney"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleKidney_DetoxifierKidney"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerDetoxifierUtilityModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -291,32 +273,26 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleKidney_DetoxifierKidney"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleKidney_DetoxifierKidney"]</xpath>
-              <value>
-                <li>Ferny_Bionics_UtilityModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_UtilityModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleKidney_DetoxifierKidney"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleKidney_DetoxifierKidney"]</xpath>
-              <value>
-                <li>Ferny_Bionics_UtilityModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_UtilityModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleKidney_DetoxifierKidney"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleKidney_DetoxifierKidney"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerDetoxifierUtilityModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerDetoxifierUtilityModule</spawnThingOnRemoved>
+            </value>
           </li>
         </operations>
       </match>
@@ -357,11 +333,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleLung_DetoxifierLung"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleLung_DetoxifierLung"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerAtmofilterUtilityModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -398,32 +372,26 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleLung_DetoxifierLung"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleLung_DetoxifierLung"]</xpath>
-              <value>
-                <li>Ferny_Bionics_UtilityModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_UtilityModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleLung_DetoxifierLung"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleLung_DetoxifierLung"]</xpath>
-              <value>
-                <li>Ferny_Bionics_UtilityModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_UtilityModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleLung_DetoxifierLung"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleLung_DetoxifierLung"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerAtmofilterUtilityModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerAtmofilterUtilityModule</spawnThingOnRemoved>
+            </value>
           </li>
         </operations>
       </match>
@@ -464,11 +432,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_BionicClaw"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_BionicClaw"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerPowerClawCombatModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -513,32 +479,26 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-              <value>
-                <li>Ferny_Bionics_MeleeModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_MeleeModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-              <value>
-                <li>Ferny_Bionics_MeleeModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_MeleeModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleArm_BionicClaw"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleArm_BionicClaw"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerPowerClawCombatModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerPowerClawCombatModule</spawnThingOnRemoved>
+            </value>
           </li>
         </operations>
       </match>
@@ -579,11 +539,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_ArmBlade"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_ArmBlade"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerElbowBladeCombatModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -628,32 +586,26 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ArmBlade"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ArmBlade"]</xpath>
-              <value>
-                <li>Ferny_Bionics_MeleeModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_MeleeModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ArmBlade"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ArmBlade"]</xpath>
-              <value>
-                <li>Ferny_Bionics_MeleeModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_MeleeModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleArm_ArmBlade"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleArm_ArmBlade"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerElbowBladeCombatModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerElbowBladeCombatModule</spawnThingOnRemoved>
+            </value>
           </li>
         </operations>
       </match>
@@ -694,11 +646,9 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationRemove">
             <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_ZeusKnuckles"]</xpath>
-            <match Class="PatchOperationRemove">
-              <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_ZeusKnuckles"]</xpath>
-            </match>
+            <success>Always</success>
           </li>
           <li Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="BM_SpacerZeusfistCombatModule"]/comps/li[@Class="CompProperties_Usable"]</xpath>
@@ -743,41 +693,33 @@
               </value>
             </nomatch>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ZeusKnuckles"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ZeusKnuckles"]</xpath>
-              <value>
-                <li>Ferny_Bionics_UltratechModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_UltratechModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ZeusKnuckles"]</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_ZeusKnuckles"]</xpath>
-              <value>
-                <li>Ferny_Bionics_UltratechModules</li>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <li>Ferny_Bionics_UltratechModules</li>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleArm_ZeusKnuckles"]/spawnThingOnRemoved</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleArm_ZeusKnuckles"]/spawnThingOnRemoved</xpath>
-              <value>
-                <spawnThingOnRemoved>BM_SpacerZeusfistCombatModule</spawnThingOnRemoved>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <spawnThingOnRemoved>BM_SpacerZeusfistCombatModule</spawnThingOnRemoved>
+            </value>
           </li>
-          <li Class="PatchOperationConditional">
+          <li Class="PatchOperationReplace">
             <xpath>Defs/HediffDef[defName="LTS_ModuleArm_ZeusKnuckles"]/comps/li[@Class="HediffCompProperties_VerbGiver"]/tools/li/power</xpath>
-            <match Class="PatchOperationReplace">
-              <xpath>Defs/HediffDef[defName="LTS_ModuleArm_ZeusKnuckles"]/comps/li[@Class="HediffCompProperties_VerbGiver"]/tools/li/power</xpath>
-              <value>
-                <power>22</power>
-              </value>
-            </match>
+            <success>Always</success>
+            <value>
+              <power>22</power>
+            </value>
           </li>
         </operations>
       </match>
