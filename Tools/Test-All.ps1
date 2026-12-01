@@ -97,7 +97,13 @@ foreach ($op in $tops) {
     $t = $Matches[1]; $slot = $a.value.ProgressionLESS_Missing
     if (-not $blocks[$t]) { $blocks[$t] = New-Object Collections.Generic.List[object] }
     if (-not $blocks[$t].Contains($op)) { $blocks[$t].Add($op) }
-    if ($op.xpath -match '^Defs/ThingDef\[defName="([^"]+)"\]$') { $items["$t|$slot"] = $Matches[1] }
+  }
+  foreach ($c in $op.SelectNodes('descendant-or-self::*[starts-with(xpath, ''Defs/ThingDef[defName="'')][.//value/ProgressionLESS_Missing]')) {
+    if ($c.xpath -notmatch '^Defs/ThingDef\[defName="([^"]+)"\]$') { continue }
+    $thing = $Matches[1]
+    foreach ($a in $c.SelectNodes('.//*[value/ProgressionLESS_Missing]')) {
+      if ($a.xpath -match 'defName="([^"]+)"') { $items["$($Matches[1])|$($a.value.ProgressionLESS_Missing)"] = $thing }
+    }
   }
 }
 $checked = 0
