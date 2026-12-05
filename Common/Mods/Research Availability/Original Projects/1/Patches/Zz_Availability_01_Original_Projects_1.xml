@@ -10,7 +10,7 @@
           <ResearchProjectDef>
             <defName>LTS_EmergencyImplants</defName>
             <label>emergency shield</label>
-            <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defence against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
+            <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defense against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
 
 Requires 20 uranium to refuel.</description>
             <baseCost>500</baseCost>
@@ -34,7 +34,7 @@ Requires 20 uranium to refuel.</description>
             <ResearchProjectDef>
               <defName>LTS_EmergencyImplants</defName>
               <label>emergency shield</label>
-              <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defence against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
+              <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defense against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
 
 Requires 20 uranium to refuel.</description>
               <baseCost>500</baseCost>
@@ -93,7 +93,7 @@ Requires 20 uranium to refuel.</description>
       <match Class="PatchOperationReplace">
         <xpath>Defs/ResearchProjectDef[defName="LTS_EmergencyImplants"]/description</xpath>
         <value>
-          <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defence against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
+          <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defense against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
 
 Requires 20 uranium to refuel.</description>
         </value>
@@ -101,7 +101,7 @@ Requires 20 uranium to refuel.</description>
       <nomatch Class="PatchOperationAdd">
         <xpath>Defs/ResearchProjectDef[defName="LTS_EmergencyImplants"]</xpath>
         <value>
-          <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defence against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
+          <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defense against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
 
 Requires 20 uranium to refuel.</description>
         </value>
@@ -114,7 +114,7 @@ Requires 20 uranium to refuel.</description>
         <match Class="PatchOperationReplace">
           <xpath>Defs/ResearchProjectDef[defName="LTS_EmergencyImplants"]/description</xpath>
           <value>
-            <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defence against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
+            <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defense against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
 
 Requires 20 uranium to refuel.</description>
           </value>
@@ -122,7 +122,7 @@ Requires 20 uranium to refuel.</description>
         <nomatch Class="PatchOperationAdd">
           <xpath>Defs/ResearchProjectDef[defName="LTS_EmergencyImplants"]</xpath>
           <value>
-            <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defence against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
+            <description>Manufacture an implanted projectile-repulsion device, designed to provide a window of defense against small bandit and animal attacks, until backup can arrive. Due to the simplified, minimised design of the implant, it does not recharge and must be refueled between uses, though it also protects from melee damage. It is most commonly used by frontier world travelers and wealthy explorers.
 
 Requires 20 uranium to refuel.</description>
           </value>
