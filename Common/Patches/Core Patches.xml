@@ -12,7 +12,7 @@
             <label>Bionic replacements</label>
             <description>Powered artificial limbs and sensory organs combine mechanical strength with neural control to replace lost anatomy.
 
-Manufacture an advanced artificial arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.</description>
+Manufacture advanced artificial arms and legs. Silenced mini-servos give great strength and speed, while the biogel nerve-link gives exquisite control. A lattice-dust healing system lets them recover from damage.</description>
             <baseCost>500</baseCost>
             <techLevel>Spacer</techLevel>
             <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -36,7 +36,7 @@ Manufacture an advanced artificial arm. Silenced mini-servos give great strength
               <label>Bionic replacements</label>
               <description>Powered artificial limbs and sensory organs combine mechanical strength with neural control to replace lost anatomy.
 
-Manufacture an advanced artificial arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.</description>
+Manufacture advanced artificial arms and legs. Silenced mini-servos give great strength and speed, while the biogel nerve-link gives exquisite control. A lattice-dust healing system lets them recover from damage.</description>
               <baseCost>500</baseCost>
               <techLevel>Spacer</techLevel>
               <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -95,7 +95,7 @@ Manufacture an advanced artificial arm. Silenced mini-servos give great strength
         <value>
           <description>Powered artificial limbs and sensory organs combine mechanical strength with neural control to replace lost anatomy.
 
-Manufacture an advanced artificial arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.</description>
+Manufacture advanced artificial arms and legs. Silenced mini-servos give great strength and speed, while the biogel nerve-link gives exquisite control. A lattice-dust healing system lets them recover from damage.</description>
         </value>
       </match>
       <nomatch Class="PatchOperationAdd">
@@ -103,7 +103,7 @@ Manufacture an advanced artificial arm. Silenced mini-servos give great strength
         <value>
           <description>Powered artificial limbs and sensory organs combine mechanical strength with neural control to replace lost anatomy.
 
-Manufacture an advanced artificial arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.</description>
+Manufacture advanced artificial arms and legs. Silenced mini-servos give great strength and speed, while the biogel nerve-link gives exquisite control. A lattice-dust healing system lets them recover from damage.</description>
         </value>
       </nomatch>
     </match>
@@ -116,7 +116,7 @@ Manufacture an advanced artificial arm. Silenced mini-servos give great strength
           <value>
             <description>Powered artificial limbs and sensory organs combine mechanical strength with neural control to replace lost anatomy.
 
-Manufacture an advanced artificial arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.</description>
+Manufacture advanced artificial arms and legs. Silenced mini-servos give great strength and speed, while the biogel nerve-link gives exquisite control. A lattice-dust healing system lets them recover from damage.</description>
           </value>
         </match>
         <nomatch Class="PatchOperationAdd">
@@ -124,7 +124,7 @@ Manufacture an advanced artificial arm. Silenced mini-servos give great strength
           <value>
             <description>Powered artificial limbs and sensory organs combine mechanical strength with neural control to replace lost anatomy.
 
-Manufacture an advanced artificial arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.</description>
+Manufacture advanced artificial arms and legs. Silenced mini-servos give great strength and speed, while the biogel nerve-link gives exquisite control. A lattice-dust healing system lets them recover from damage.</description>
           </value>
         </nomatch>
       </match>
@@ -1827,14 +1827,14 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
         <li Class="PatchOperationReplace">
           <xpath>Defs/ThingDef[defName="BionicLeg"]/recipeMaker/researchPrerequisite</xpath>
           <value>
-            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+            <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
           </value>
         </li>
         <li Class="PatchOperationReplace">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="BionicLeg"]/recipeMaker/researchPrerequisite</xpath>
           <success>Always</success>
           <value>
-            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+            <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
           </value>
         </li>
       </operations>
@@ -1847,14 +1847,14 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
             <xpath>Defs/ThingDef[defName="BionicLeg"]/recipeMaker/researchPrerequisite</xpath>
             <success>Always</success>
             <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+              <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
             </value>
           </li>
           <li Class="PatchOperationReplace">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="BionicLeg"]/recipeMaker/researchPrerequisite</xpath>
             <success>Always</success>
             <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+              <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
             </value>
           </li>
         </operations>
@@ -1868,14 +1868,14 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
         <li Class="PatchOperationAdd">
           <xpath>Defs/ThingDef[defName="BionicLeg"]/recipeMaker[not(researchPrerequisite)]</xpath>
           <value>
-            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+            <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
           </value>
         </li>
         <li Class="PatchOperationAdd">
           <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="BionicLeg"]/recipeMaker[not(researchPrerequisite)]</xpath>
           <success>Always</success>
           <value>
-            <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+            <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
           </value>
         </li>
       </operations>
@@ -1888,14 +1888,14 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
             <xpath>Defs/ThingDef[defName="BionicLeg"]/recipeMaker[not(researchPrerequisite)]</xpath>
             <success>Always</success>
             <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+              <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
             </value>
           </li>
           <li Class="PatchOperationAdd">
             <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="BionicLeg"]/recipeMaker[not(researchPrerequisite)]</xpath>
             <success>Always</success>
             <value>
-              <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+              <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
             </value>
           </li>
         </operations>
@@ -2004,14 +2004,14 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
     <xpath>Defs/RecipeDef[defName="Make_BionicLeg"]/researchPrerequisite</xpath>
     <success>Always</success>
     <value>
-      <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+      <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/RecipeDef[defName="Make_BionicLeg"][not(researchPrerequisite)]</xpath>
     <success>Always</success>
     <value>
-      <researchPrerequisite Inherit="False">Ferny_Bionics_BionicBodyParts</researchPrerequisite>
+      <researchPrerequisite Inherit="False">Bionics</researchPrerequisite>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
