@@ -82,11 +82,11 @@
     <baseCost>250</baseCost>
     <techLevel>Industrial</techLevel>
     <prerequisites>
-      <li>SpecializedLimbs</li>
+      <li>Ferny_Bionics_ProstheticParts</li>
     </prerequisites>
     <tab>Ferny_Bionics</tab>
-    <researchViewX>1.00</researchViewX>
-    <researchViewY>2.80</researchViewY>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef MayRequire="sarg.alphaimplants">
     <defName>Ferny_Bionics_AnimalProstheticParts</defName>
@@ -177,7 +177,7 @@
   <ResearchProjectDef>
     <defName>Ferny_Bionics_BionicBodyParts</defName>
     <label>bionic body parts</label>
-    <description>Manufacture advanced artificial limbs, sense organs and spines with a biogel nerve-link. Covers, depending on your mods: bionic leg, bionic ear, bionic eye, bionic jaw, bionic spine, bionic tongue, bionic finger, bionic foot, bionic hand, bionic toe, bionic nose, silent jaw, bionic locomotive spine, bionic strider leg, pyrinth arm, pyrinth eye and pyrinth leg.</description>
+    <description>Manufacture advanced artificial limbs, sense organs and spines with a biogel nerve-link. Covers, depending on your mods: bionic ear, bionic eye, bionic jaw, bionic spine, bionic tongue, bionic finger, bionic foot, bionic hand, bionic toe, bionic nose, silent jaw, bionic locomotive spine, bionic strider leg, pyrinth arm, pyrinth eye and pyrinth leg.</description>
     <baseCost>500</baseCost>
     <techLevel>Spacer</techLevel>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
