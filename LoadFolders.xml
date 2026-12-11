@@ -15,6 +15,7 @@
     <li IfModActive="zal.chimeracreation">Common/Mods/Chimera Creation (Continued)</li>
     <li IfModActive="vat.epoeforkedroyalty">Common/Mods/EPOE-Forked Royalty DLC expansion</li>
     <li IfModActive="vat.epoeforked">Common/Mods/Expanded Prosthetics and Organ Engineering - Forked</li>
+    <li IfModActiveAll="vat.epoeforked,dankpyon.medieval.overhaul">Common/Mods/EPOE Forked + Medieval Overhaul</li>
     <li IfModActive="vanillaracesexpanded.android">Common/Mods/Vanilla Races Expanded - Android</li>
     <li IfModActive="vanillaexpanded.vgeneticsemorelabstuff">Common/Mods/Vanilla Genetics Expanded - More Lab Stuff</li>
     <li IfModActive="vanillaexpanded.vgeneticse">Common/Mods/Vanilla Genetics Expanded</li>
@@ -133,6 +134,7 @@
     <li IfModActive="zal.chimeracreation">Common/Mods/Chimera Creation (Continued)</li>
     <li IfModActive="vat.epoeforkedroyalty">Common/Mods/EPOE-Forked Royalty DLC expansion</li>
     <li IfModActive="vat.epoeforked">Common/Mods/Expanded Prosthetics and Organ Engineering - Forked</li>
+    <li IfModActiveAll="vat.epoeforked,dankpyon.medieval.overhaul">Common/Mods/EPOE Forked + Medieval Overhaul</li>
     <li IfModActive="vanillaracesexpanded.android">Common/Mods/Vanilla Races Expanded - Android</li>
     <li IfModActive="vanillaexpanded.vgeneticsemorelabstuff">Common/Mods/Vanilla Genetics Expanded - More Lab Stuff</li>
     <li IfModActive="vanillaexpanded.vgeneticse">Common/Mods/Vanilla Genetics Expanded</li>

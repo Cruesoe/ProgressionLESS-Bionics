@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SteelArm" or defName="HookHand"]/recipeMaker/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SteelArm" or defName="HookHand"]/recipeMaker/recipeUsers</xpath>
+      <value>
+        <li>DankPyon_Anvil</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="SteelArm" or defName="HookHand"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="SteelArm" or defName="HookHand"]/recipeMaker</xpath>
+        <value>
+          <recipeUsers>
+            <li>DankPyon_Anvil</li>
+          </recipeUsers>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="SteelArm" or defName="HookHand"]</xpath>
+        <value>
+          <recipeMaker>
+            <recipeUsers>
+              <li>DankPyon_Anvil</li>
+            </recipeUsers>
+          </recipeMaker>
+        </value>
+      </nomatch>
+    </nomatch>
+  </Operation>
+</Patch>
