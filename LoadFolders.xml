@@ -82,15 +82,12 @@
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,oskarpotocki.vfe.empire">Common/Mods/Conditional/Integrated Implants/Crafting and research 027</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework">Common/Mods/Conditional/Integrated Implants/Crafting and research 026</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,vanillaexpanded.vwenl">Common/Mods/Conditional/Integrated Implants/Crafting and research 025</li>
-    <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Crafting and research 024</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 023</li>
-    <li IfModActive="lts.i" IfModActiveAll="vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Crafting and research 022</li>
     <li IfModActive="lts.i" IfModActiveAll="vanillaexpanded.gravship">Common/Mods/Conditional/Integrated Implants/Crafting and research 021</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillafactionsexpanded.core">Common/Mods/Conditional/Integrated Implants/Crafting and research 020</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 019</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.odyssey">Common/Mods/Conditional/Integrated Implants/Crafting and research 018</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework">Common/Mods/Conditional/Integrated Implants/Crafting and research 017</li>
-    <li IfModActive="lts.i" IfModActiveAll="vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Crafting and research 016</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 015</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.biotech,ludeon.rimworld.odyssey">Common/Mods/Conditional/Integrated Implants/Crafting and research 014</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 013</li>
@@ -106,7 +103,6 @@
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.anomaly">Common/Mods/Conditional/Integrated Implants/Crafting and research 003</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.ideology">Common/Mods/Conditional/Integrated Implants/Crafting and research 002</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 001</li>
-    <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Requires ebsg.framework + vanillaquestsexpanded.cryptoforge</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,ludeon.rimworld.anomaly">Common/Mods/Conditional/Integrated Implants/Requires ebsg.framework + ludeon.rimworld.anomaly</li>
     <li IfModActive="icc.fov.orbiter">Common/Mods/Faction - Orbiters</li>
     <li IfModActive="hlx.ultratechalteredcarbon">Common/Mods/Altered Carbon 2 ReSleeved</li>
@@ -201,15 +197,12 @@
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,oskarpotocki.vfe.empire">Common/Mods/Conditional/Integrated Implants/Crafting and research 027</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework">Common/Mods/Conditional/Integrated Implants/Crafting and research 026</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,vanillaexpanded.vwenl">Common/Mods/Conditional/Integrated Implants/Crafting and research 025</li>
-    <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Crafting and research 024</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 023</li>
-    <li IfModActive="lts.i" IfModActiveAll="vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Crafting and research 022</li>
     <li IfModActive="lts.i" IfModActiveAll="vanillaexpanded.gravship">Common/Mods/Conditional/Integrated Implants/Crafting and research 021</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillafactionsexpanded.core">Common/Mods/Conditional/Integrated Implants/Crafting and research 020</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 019</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.odyssey">Common/Mods/Conditional/Integrated Implants/Crafting and research 018</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework">Common/Mods/Conditional/Integrated Implants/Crafting and research 017</li>
-    <li IfModActive="lts.i" IfModActiveAll="vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Crafting and research 016</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 015</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.biotech,ludeon.rimworld.odyssey">Common/Mods/Conditional/Integrated Implants/Crafting and research 014</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 013</li>
@@ -225,7 +218,6 @@
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.anomaly">Common/Mods/Conditional/Integrated Implants/Crafting and research 003</li>
     <li IfModActive="lts.i" IfModActiveAll="ludeon.rimworld.ideology">Common/Mods/Conditional/Integrated Implants/Crafting and research 002</li>
     <li IfModActive="lts.i">Common/Mods/Conditional/Integrated Implants/Crafting and research 001</li>
-    <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,vanillaquestsexpanded.cryptoforge">Common/Mods/Conditional/Integrated Implants/Requires ebsg.framework + vanillaquestsexpanded.cryptoforge</li>
     <li IfModActive="lts.i" IfModActiveAll="ebsg.framework,ludeon.rimworld.anomaly">Common/Mods/Conditional/Integrated Implants/Requires ebsg.framework + ludeon.rimworld.anomaly</li>
     <li IfModActive="icc.fov.orbiter">Common/Mods/Faction - Orbiters</li>
     <li IfModActive="hlx.ultratechalteredcarbon">Common/Mods/Altered Carbon 2 ReSleeved</li>

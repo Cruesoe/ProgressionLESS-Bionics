@@ -1822,45 +1822,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-    <nomatch Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>Defs/ResearchProjectDef[prerequisites/li="Ferny_Bionics_LTS_ModuleArm_CryptoClaw" or hiddenPrerequisites/li="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationAdd">
-                <xpath>Defs/ResearchProjectDef[prerequisites/li="Ferny_Bionics_LTS_ModuleArm_CryptoClaw" or hiddenPrerequisites/li="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"][not(prerequisites)]</xpath>
-                <success>Always</success>
-                <value>
-                  <prerequisites />
-                </value>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-                <match Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[prerequisites/li="Ferny_Bionics_LTS_ModuleArm_CryptoClaw" or hiddenPrerequisites/li="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"][defName!="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]/prerequisites[not(li="Ferny_Bionics_LTS_ModuleArm_BionicClaw")]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <li>Ferny_Bionics_LTS_ModuleArm_BionicClaw</li>
-                  </value>
-                </match>
-              </li>
-              <li Class="PatchOperationRemove">
-                <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-                <success>Always</success>
-              </li>
-              <li Class="PatchOperationRemove">
-                <xpath>Defs/ResearchProjectDef/hiddenPrerequisites/li[text()="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-                <success>Always</success>
-              </li>
-            </operations>
-          </match>
-        </li>
-      </operations>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
     <nomatch Class="PatchOperationSequence">
       <operations>
