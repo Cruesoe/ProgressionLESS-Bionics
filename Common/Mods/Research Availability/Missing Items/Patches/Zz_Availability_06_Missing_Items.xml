@@ -65426,7 +65426,7 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_BionicKidney" or defName="LTS_BionicLiver" or defName="LTS_BionicLung" or defName="LTS_BionicNose" or defName="LTS_BrainDetonator" or defName="LTS_CerebrexNode" or defName="LTS_CryptoCoagulator" or defName="LTS_EmergencyVacseal" or defName="LTS_FireSupressionSystem" or defName="LTS_GourmandTongue" or defName="LTS_Gravlifter" or defName="LTS_GunneryAssistant" or defName="LTS_JotunnskinGland" or defName="LTS_ManipulationTail" or defName="LTS_MemoryDatabank" or defName="LTS_ModuleArm_ArmBlade" or defName="LTS_ModuleArm_BionicClaw" or defName="LTS_ModuleArm_CryptoClaw" or defName="LTS_ModuleArm_DartGun" or defName="LTS_ModuleArm_DeathGrip" or defName="LTS_ModuleArm_Fletcher" or defName="LTS_ModuleArm_Gauss" or defName="LTS_ModuleArm_Incinerator"] | Defs/ReplaceLib.ReplacerDef/replacers/li[(replace="LTS_BionicKidney" and with!="LTS_BionicKidney") or (replace="LTS_BionicLiver" and with!="LTS_BionicLiver") or (replace="LTS_BionicLung" and with!="LTS_BionicLung") or (replace="LTS_BionicNose" and with!="LTS_BionicNose") or (replace="LTS_BrainDetonator" and with!="LTS_BrainDetonator") or (replace="LTS_CerebrexNode" and with!="LTS_CerebrexNode") or (replace="LTS_CryptoCoagulator" and with!="LTS_CryptoCoagulator") or (replace="LTS_EmergencyVacseal" and with!="LTS_EmergencyVacseal") or (replace="LTS_FireSupressionSystem" and with!="LTS_FireSupressionSystem") or (replace="LTS_GourmandTongue" and with!="LTS_GourmandTongue") or (replace="LTS_Gravlifter" and with!="LTS_Gravlifter") or (replace="LTS_GunneryAssistant" and with!="LTS_GunneryAssistant") or (replace="LTS_JotunnskinGland" and with!="LTS_JotunnskinGland") or (replace="LTS_ManipulationTail" and with!="LTS_ManipulationTail") or (replace="LTS_MemoryDatabank" and with!="LTS_MemoryDatabank") or (replace="LTS_ModuleArm_ArmBlade" and with!="LTS_ModuleArm_ArmBlade") or (replace="LTS_ModuleArm_BionicClaw" and with!="LTS_ModuleArm_BionicClaw") or (replace="LTS_ModuleArm_CryptoClaw" and with!="LTS_ModuleArm_CryptoClaw") or (replace="LTS_ModuleArm_DartGun" and with!="LTS_ModuleArm_DartGun") or (replace="LTS_ModuleArm_DeathGrip" and with!="LTS_ModuleArm_DeathGrip") or (replace="LTS_ModuleArm_Fletcher" and with!="LTS_ModuleArm_Fletcher") or (replace="LTS_ModuleArm_Gauss" and with!="LTS_ModuleArm_Gauss")]</xpath>
+    <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_BionicKidney" or defName="LTS_BionicLiver" or defName="LTS_BionicLung" or defName="LTS_BionicNose" or defName="LTS_BrainDetonator" or defName="LTS_CerebrexNode" or defName="LTS_EmergencyVacseal" or defName="LTS_FireSupressionSystem" or defName="LTS_GourmandTongue" or defName="LTS_Gravlifter" or defName="LTS_GunneryAssistant" or defName="LTS_ManipulationTail" or defName="LTS_MemoryDatabank" or defName="LTS_ModuleArm_ArmBlade" or defName="LTS_ModuleArm_BionicClaw" or defName="LTS_ModuleArm_DartGun" or defName="LTS_ModuleArm_DeathGrip" or defName="LTS_ModuleArm_Fletcher" or defName="LTS_ModuleArm_Gauss" or defName="LTS_ModuleArm_Incinerator"] | Defs/ReplaceLib.ReplacerDef/replacers/li[(replace="LTS_BionicKidney" and with!="LTS_BionicKidney") or (replace="LTS_BionicLiver" and with!="LTS_BionicLiver") or (replace="LTS_BionicLung" and with!="LTS_BionicLung") or (replace="LTS_BionicNose" and with!="LTS_BionicNose") or (replace="LTS_BrainDetonator" and with!="LTS_BrainDetonator") or (replace="LTS_CerebrexNode" and with!="LTS_CerebrexNode") or (replace="LTS_CryptoCoagulator" and with!="LTS_CryptoCoagulator") or (replace="LTS_EmergencyVacseal" and with!="LTS_EmergencyVacseal") or (replace="LTS_FireSupressionSystem" and with!="LTS_FireSupressionSystem") or (replace="LTS_GourmandTongue" and with!="LTS_GourmandTongue") or (replace="LTS_Gravlifter" and with!="LTS_Gravlifter") or (replace="LTS_GunneryAssistant" and with!="LTS_GunneryAssistant") or (replace="LTS_JotunnskinGland" and with!="LTS_JotunnskinGland") or (replace="LTS_ManipulationTail" and with!="LTS_ManipulationTail") or (replace="LTS_MemoryDatabank" and with!="LTS_MemoryDatabank") or (replace="LTS_ModuleArm_ArmBlade" and with!="LTS_ModuleArm_ArmBlade") or (replace="LTS_ModuleArm_BionicClaw" and with!="LTS_ModuleArm_BionicClaw") or (replace="LTS_ModuleArm_CryptoClaw" and with!="LTS_ModuleArm_CryptoClaw") or (replace="LTS_ModuleArm_DartGun" and with!="LTS_ModuleArm_DartGun") or (replace="LTS_ModuleArm_DeathGrip" and with!="LTS_ModuleArm_DeathGrip") or (replace="LTS_ModuleArm_Fletcher" and with!="LTS_ModuleArm_Fletcher") or (replace="LTS_ModuleArm_Gauss" and with!="LTS_ModuleArm_Gauss")]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
@@ -66233,58 +66233,9 @@
           </match>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>Defs/ThingDef[defName="LTS_CryptoCoagulator"]</xpath>
-          <match Class="PatchOperationConditional">
-            <xpath>Defs/ThingDef[defName="LTS_CryptoCoagulator"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-            <nomatch Class="PatchOperationConditional">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_CryptoCoagulator"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-              <nomatch Class="PatchOperationConditional">
-                <xpath>Defs/RecipeDef[defName="Make_LTS_CryptoCoagulator"]</xpath>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                  </value>
-                </nomatch>
-              </nomatch>
-            </nomatch>
-          </match>
-          <nomatch Class="PatchOperationConditional">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_CryptoCoagulator"]</xpath>
-            <match Class="PatchOperationConditional">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_CryptoCoagulator"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-              <nomatch Class="PatchOperationConditional">
-                <xpath>Defs/RecipeDef[defName="Make_LTS_CryptoCoagulator"]</xpath>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                  </value>
-                </nomatch>
-              </nomatch>
-            </match>
-            <nomatch Class="PatchOperationAdd">
-              <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-              <success>Always</success>
-              <value>
-                <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-              </value>
-            </nomatch>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
           <xpath>Defs/ReplaceLib.ReplacerDef/replacers/li[replace="LTS_CryptoCoagulator" and with!="LTS_CryptoCoagulator"]</xpath>
           <match Class="PatchOperationSequence">
             <operations>
-              <li Class="PatchOperationAdd">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-                <success>Always</success>
-                <value>
-                  <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                </value>
-              </li>
               <li Class="PatchOperationConditional">
                 <xpath>Defs/ThingDef[defName="LTS_CryptoCoagulator"]/recipeMaker</xpath>
                 <match Class="PatchOperationSequence">
@@ -66987,58 +66938,9 @@
           </match>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>Defs/ThingDef[defName="LTS_JotunnskinGland"]</xpath>
-          <match Class="PatchOperationConditional">
-            <xpath>Defs/ThingDef[defName="LTS_JotunnskinGland"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-            <nomatch Class="PatchOperationConditional">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_JotunnskinGland"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-              <nomatch Class="PatchOperationConditional">
-                <xpath>Defs/RecipeDef[defName="Make_LTS_JotunnskinGland"]</xpath>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                  </value>
-                </nomatch>
-              </nomatch>
-            </nomatch>
-          </match>
-          <nomatch Class="PatchOperationConditional">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_JotunnskinGland"]</xpath>
-            <match Class="PatchOperationConditional">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_JotunnskinGland"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-              <nomatch Class="PatchOperationConditional">
-                <xpath>Defs/RecipeDef[defName="Make_LTS_JotunnskinGland"]</xpath>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                  </value>
-                </nomatch>
-              </nomatch>
-            </match>
-            <nomatch Class="PatchOperationAdd">
-              <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-              <success>Always</success>
-              <value>
-                <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-              </value>
-            </nomatch>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
           <xpath>Defs/ReplaceLib.ReplacerDef/replacers/li[replace="LTS_JotunnskinGland" and with!="LTS_JotunnskinGland"]</xpath>
           <match Class="PatchOperationSequence">
             <operations>
-              <li Class="PatchOperationAdd">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-                <success>Always</success>
-                <value>
-                  <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                </value>
-              </li>
               <li Class="PatchOperationConditional">
                 <xpath>Defs/ThingDef[defName="LTS_JotunnskinGland"]/recipeMaker</xpath>
                 <match Class="PatchOperationSequence">
@@ -67624,46 +67526,9 @@
           </match>
         </li>
         <li Class="PatchOperationConditional">
-          <xpath>Defs/ThingDef[defName="LTS_ModuleArm_CryptoClaw"]</xpath>
-          <match Class="PatchOperationConditional">
-            <xpath>Defs/ThingDef[defName="LTS_ModuleArm_CryptoClaw"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-            <nomatch Class="PatchOperationConditional">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_ModuleArm_CryptoClaw"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-              <nomatch Class="PatchOperationConditional">
-                <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_CryptoClaw"]</xpath>
-                <nomatch Class="PatchOperationRemove">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-                  <success>Always</success>
-                </nomatch>
-              </nomatch>
-            </nomatch>
-          </match>
-          <nomatch Class="PatchOperationConditional">
-            <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_ModuleArm_CryptoClaw"]</xpath>
-            <match Class="PatchOperationConditional">
-              <xpath>Defs/PyrinthBionics.PyrinthItemDef[defName="LTS_ModuleArm_CryptoClaw"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-              <nomatch Class="PatchOperationConditional">
-                <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_CryptoClaw"]</xpath>
-                <nomatch Class="PatchOperationRemove">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-                  <success>Always</success>
-                </nomatch>
-              </nomatch>
-            </match>
-            <nomatch Class="PatchOperationRemove">
-              <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-              <success>Always</success>
-            </nomatch>
-          </nomatch>
-        </li>
-        <li Class="PatchOperationConditional">
           <xpath>Defs/ReplaceLib.ReplacerDef/replacers/li[replace="LTS_ModuleArm_CryptoClaw" and with!="LTS_ModuleArm_CryptoClaw"]</xpath>
           <match Class="PatchOperationSequence">
             <operations>
-              <li Class="PatchOperationRemove">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-                <success>Always</success>
-              </li>
               <li Class="PatchOperationConditional">
                 <xpath>Defs/ThingDef[defName="LTS_ModuleArm_CryptoClaw"]/recipeMaker</xpath>
                 <match Class="PatchOperationSequence">
@@ -68310,7 +68175,7 @@
     <nomatch Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>Defs/ThingDef[defName="LTS_BionicKidney" or defName="LTS_BionicLiver" or defName="LTS_BionicLung" or defName="LTS_BionicNose" or defName="LTS_CerebrexNode" or defName="LTS_CryptoCoagulator" or defName="LTS_GourmandTongue" or defName="LTS_Gravlifter" or defName="LTS_GunneryAssistant" or defName="LTS_JotunnskinGland" or defName="LTS_MemoryDatabank" or defName="LTS_ModuleArm_ArmBlade" or defName="LTS_ModuleArm_BionicClaw" or defName="LTS_ModuleArm_CryptoClaw" or defName="LTS_ModuleArm_DartGun" or defName="LTS_ModuleArm_DeathGrip" or defName="LTS_ModuleArm_Gauss" or defName="LTS_ModuleArm_Incinerator"]</xpath>
+          <xpath>Defs/ThingDef[defName="LTS_BionicKidney" or defName="LTS_BionicLiver" or defName="LTS_BionicLung" or defName="LTS_BionicNose" or defName="LTS_CerebrexNode" or defName="LTS_GourmandTongue" or defName="LTS_Gravlifter" or defName="LTS_GunneryAssistant" or defName="LTS_MemoryDatabank" or defName="LTS_ModuleArm_ArmBlade" or defName="LTS_ModuleArm_BionicClaw" or defName="LTS_ModuleArm_DartGun" or defName="LTS_ModuleArm_DeathGrip" or defName="LTS_ModuleArm_Gauss" or defName="LTS_ModuleArm_Incinerator"]</xpath>
           <match Class="PatchOperationSequence">
             <operations>
               <li Class="PatchOperationConditional">
@@ -68429,29 +68294,6 @@
                 </nomatch>
               </li>
               <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="LTS_CryptoCoagulator"]</xpath>
-                <match Class="PatchOperationConditional">
-                  <xpath>Defs/ThingDef[defName="LTS_CryptoCoagulator"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-                  <nomatch Class="PatchOperationConditional">
-                    <xpath>Defs/RecipeDef[defName="Make_LTS_CryptoCoagulator"]</xpath>
-                    <nomatch Class="PatchOperationAdd">
-                      <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-                      <success>Always</success>
-                      <value>
-                        <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                      </value>
-                    </nomatch>
-                  </nomatch>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                  </value>
-                </nomatch>
-              </li>
-              <li Class="PatchOperationConditional">
                 <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]</xpath>
                 <match Class="PatchOperationConditional">
                   <xpath>Defs/ThingDef[defName="LTS_GourmandTongue"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
@@ -68521,29 +68363,6 @@
                 </nomatch>
               </li>
               <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="LTS_JotunnskinGland"]</xpath>
-                <match Class="PatchOperationConditional">
-                  <xpath>Defs/ThingDef[defName="LTS_JotunnskinGland"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-                  <nomatch Class="PatchOperationConditional">
-                    <xpath>Defs/RecipeDef[defName="Make_LTS_JotunnskinGland"]</xpath>
-                    <nomatch Class="PatchOperationAdd">
-                      <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-                      <success>Always</success>
-                      <value>
-                        <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                      </value>
-                    </nomatch>
-                  </nomatch>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-                  <success>Always</success>
-                  <value>
-                    <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                  </value>
-                </nomatch>
-              </li>
-              <li Class="PatchOperationConditional">
                 <xpath>Defs/ThingDef[defName="LTS_MemoryDatabank"]</xpath>
                 <match Class="PatchOperationConditional">
                   <xpath>Defs/ThingDef[defName="LTS_MemoryDatabank"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
@@ -68597,23 +68416,6 @@
                 </match>
                 <nomatch Class="PatchOperationRemove">
                   <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-                  <success>Always</success>
-                </nomatch>
-              </li>
-              <li Class="PatchOperationConditional">
-                <xpath>Defs/ThingDef[defName="LTS_ModuleArm_CryptoClaw"]</xpath>
-                <match Class="PatchOperationConditional">
-                  <xpath>Defs/ThingDef[defName="LTS_ModuleArm_CryptoClaw"]/recipeMaker[not(@IsNull="True" or @IsNull="true")]</xpath>
-                  <nomatch Class="PatchOperationConditional">
-                    <xpath>Defs/RecipeDef[defName="Make_LTS_ModuleArm_CryptoClaw"]</xpath>
-                    <nomatch Class="PatchOperationRemove">
-                      <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
-                      <success>Always</success>
-                    </nomatch>
-                  </nomatch>
-                </match>
-                <nomatch Class="PatchOperationRemove">
-                  <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
                   <success>Always</success>
                 </nomatch>
               </li>
@@ -68743,13 +68545,6 @@
                 </value>
               </li>
               <li Class="PatchOperationAdd">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
-                <success>Always</success>
-                <value>
-                  <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                </value>
-              </li>
-              <li Class="PatchOperationAdd">
                 <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_MolecularImplants"]</xpath>
                 <success>Always</success>
                 <value>
@@ -68771,13 +68566,6 @@
                 </value>
               </li>
               <li Class="PatchOperationAdd">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
-                <success>Always</success>
-                <value>
-                  <ProgressionLESS_Missing>3</ProgressionLESS_Missing>
-                </value>
-              </li>
-              <li Class="PatchOperationAdd">
                 <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_NeuralImplants"]</xpath>
                 <success>Always</success>
                 <value>
@@ -68790,10 +68578,6 @@
               </li>
               <li Class="PatchOperationRemove">
                 <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_BionicClaw"]</xpath>
-                <success>Always</success>
-              </li>
-              <li Class="PatchOperationRemove">
-                <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_LTS_ModuleArm_CryptoClaw"]</xpath>
                 <success>Always</success>
               </li>
               <li Class="PatchOperationAdd">
@@ -91077,7 +90861,7 @@
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_FleshShapingImplants"]/ProgressionLESS_Missing</xpath>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"][ProgressionLESS_Missing="1" and ProgressionLESS_Missing="2" and ProgressionLESS_Missing="3" and ProgressionLESS_Missing="4"]</xpath>
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"][ProgressionLESS_Missing="1" and ProgressionLESS_Missing="2" and ProgressionLESS_Missing="4"]</xpath>
     <match Class="PatchOperationRemove">
       <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_HealingImplants"]</xpath>
     </match>
@@ -91107,7 +90891,7 @@
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_NeuralImplants"]/ProgressionLESS_Missing</xpath>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"][ProgressionLESS_Missing="1" and ProgressionLESS_Missing="2" and ProgressionLESS_Missing="3" and ProgressionLESS_Missing="4"]</xpath>
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"][ProgressionLESS_Missing="1" and ProgressionLESS_Missing="2" and ProgressionLESS_Missing="4"]</xpath>
     <match Class="PatchOperationRemove">
       <xpath>Defs/ResearchProjectDef[defName="Ferny_Bionics_SkinGlands"]</xpath>
     </match>

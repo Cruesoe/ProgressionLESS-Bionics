@@ -5,12 +5,13 @@
 [h2]Features[/h2]
 [list]
 [*]Overhauls bionics research, so every prosthetic, bionic, implant and organ has a place in the research tree.
+[*]With Vanilla Quests Expanded - Cryptoforge, the cryptocoagulator, jotunnskin gland and crypto claw need no research, only the ancient cryptoforge.
 [*]Prosthetics come before bionics, and bionics before advanced bionics: each upgrade still needs the part it improves on.
 [*]Covers everything from hook hands and steel arms to synthetic organs, skill chips, modular bionics, genetic implants, android parts and mechanitor implants, for colonists and animals alike.
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Bionics adds up to [b]563 research projects[/b] depending on your mods. This fork groups them into [b]at most 80[/b], most of them on their own Bionics research tab, with the Anomaly projects on the Anomaly tab:
+Progression: Bionics adds up to [b]563 research projects[/b] depending on your mods. This fork groups them into [b]at most 79[/b], most of them on their own Bionics research tab, with the Anomaly projects on the Anomaly tab:
 [list]
 [*][b]Medieval:[/b] Medieval prosthetics, Golem modules
 [*][b]Industrial:[/b] Prosthetic parts, Surrogate organs, Specialized limbs, Compact weapons, Brain wiring implants, Animal prosthetics, Animal prosthetic parts, Animal combat implants, Cybertech kits, Advanced cybertech kits
@@ -18,7 +19,7 @@ Progression: Bionics adds up to [b]563 research projects[/b] depending on your m
 [*][b]Spacer implants:[/b] Flesh shaping, Healing, Molecular, Neural and Circadian implants, Skin glands, Metabolic stomachs, Skill chips, Sanguophage implants
 [*][b]Synthetic organs:[/b] Synthetic organ set, Rib implants, Glitterworld implants
 [*][b]Modular bionics:[/b] Melee, Ranged weapon, Grenade and trap, Deployer, Projector, Mobility, Work, Utility, Power, Synthesizer, Orbital, Chemical burst and Ultratech modules, Subpersona chips
-[*][b]Integrated Implants modules:[/b] Arm, Head, and Leg and lung modules, Crypto claw module, plus the seven modules Bionic modularity replaces when it is active
+[*][b]Integrated Implants modules:[/b] Arm, Head, and Leg and lung modules, plus the seven modules Bionic modularity replaces when it is active
 [*][b]Animals:[/b] Animal bionics, Animal bionic parts, Animal bionic implants, Animal natural weapons, Animal body implants, Animal work chips, Animal strike and producer modules, Animal mind controller
 [*][b]Genetics, androids and hacking:[/b] Human genetic implants, Animal genetic implants, Android parts, Exec data programs
 [*][b]Mechanitor:[/b] Signal boosters, Basic, High and Ultra mechanitor implants, Repair probe
